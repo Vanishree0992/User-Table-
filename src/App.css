@@ -1,0 +1,59 @@
+:root{
+  --bg:#f7f7f8;
+  --card:#fff;
+  --text:#111827;
+  --muted:#6b7280;
+  --border:#e5e7eb;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--text);
+  display:grid;
+  place-items:center;
+  padding:2rem;
+}
+
+.app{
+  width:min(720px, 96vw);
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:1.25rem 1.5rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.04);
+  text-align:left;
+}
+
+h1{margin:0 0 .25rem}
+.tagline{margin:0 0 1rem;color:var(--muted)}
+
+.user-table {
+  width:100%;
+  border-collapse:collapse;
+  margin-top:0.5rem;
+  font-size:0.95rem;
+}
+.user-table thead th {
+  text-align:left;
+  padding:0.6rem 0.75rem;
+  color:var(--muted);
+  border-bottom:1px solid var(--border);
+  font-weight:600;
+}
+.user-table tbody td {
+  padding:0.55rem 0.75rem;
+  border-bottom:1px solid #f1f5f9;
+}
+.user-table tbody tr:nth-child(even) {
+  background:linear-gradient(180deg,#ffffff,#fbfbfc);
+}
+.footer{margin-top:1rem;color:var(--muted);text-align:center}
+
+/* sr-only for screen reader text */
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
